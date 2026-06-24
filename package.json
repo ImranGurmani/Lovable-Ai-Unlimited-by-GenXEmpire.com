@@ -1,0 +1,12 @@
+{
+  "name": "loveable-ai-unlimited-by-genxempire-com",
+  "version": "1.1.7",
+  "private": true,
+  "scripts": {
+    "obfuscate": "node obfuscate.js",
+    "build": "npm run obfuscate"
+  },
+  "devDependencies": {
+    "javascript-obfuscator": "^4.1.1"
+  }
+}
